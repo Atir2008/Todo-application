@@ -1,23 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do Application</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
 </head>
-<body  >
-    <h1>To Do Application</h1>
-    
-    <input  id="todo" placeholder="Enter text..." type="text">
-<button onclick="addTodo()" >Add todo</button>
-<button onclick="deleteAll()" >Delete All</button>
 
-<ul id="todolist" >   
+<body>
+  <h1>To Do Application</h1>
 
-</ul>
+  
 
+  <div class="input-container">
+    <input id="todo" placeholder="Enter text..." type="text" />
+    <button onclick="addTodo()">Add Todo</button>
+    <button onclick="deleteAll()" style="background-color:#ff4757;">Delete All</button>
+  </div>
 
-    <script src="script.js"></script>
+  <ul id="todolist"></ul>
+
+  <script src="script.js"></script>
 </body>
-</html
+</html>

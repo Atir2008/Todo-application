@@ -3,6 +3,7 @@ body{
     padding: 0;
     box-sizing: border-box;
     background-color: gray;
+  
    
   
 }
@@ -14,9 +15,13 @@ h1{
     display: flex;
     justify-content: center;
     font-size:50px;
-    margin-bottom: 100px;
     font-style: unset;
     margin-top: 20px;
+  
+  text-align: center;
+  margin: 40px 0 60px 0;
+  color: rgb(2, 0, 0); 
+
 }
 
 
@@ -28,17 +33,21 @@ input{
     margin-left: 400px;
     font-size: 19px;
 }
-
-button{
-        border: 1px solid rgba(0, 132, 255, 0.678);
-    border-radius: 20px;
-    color: black;
-    width: 100px;
-    height: 60px;
-    outline: none;
-    background-color:rgba(0, 46, 130, 0.842);
-
+button {
+  border: 1px solid rgba(0, 132, 255, 0.678);
+  border-radius: 20px;
+  color: black;
+  width: 100px;
+  height: 60px;
+  outline: none;
+  background-color: royalblue;
+  transition: all 0.9s ease; 
 }
+
+button:hover {
+  transform: scale(1.1);
+}
+
 
 ul{
     margin-left: 400px;
@@ -48,10 +57,9 @@ ul{
 }
 
 ul li {
-     text-decoration: none;
+     text-decoration: underline;
     font-size: 19px;
-   padding: 7px 10px 7px 10px;
-   color: #000000b4;
+   color: black;
 }
 
 ul li button {
@@ -61,6 +69,6 @@ ul li button {
     height: 40px;
     outline: none;
     background-color:royalblue;
-    margin: 10px;
+   margin: 9px;
 
 } 
